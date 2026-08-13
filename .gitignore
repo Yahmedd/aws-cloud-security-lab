@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credentials / environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Logs / temporary files
+*.log
+*.tmp
+*.bak
