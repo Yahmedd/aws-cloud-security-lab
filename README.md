@@ -45,7 +45,7 @@ The application was exposed through a secured HTTPS endpoint using Route 53, ACM
 
 AWS WAF was configured to inspect incoming web traffic and enforce filtering rules against malicious requests.
 
-Controlled test traffic was used to validate that suspicious requests were blocked while legitimate traffic remained accessible.
+Over 24 hours on 27 November 2025, the WAF blocked 523 of 730 requests. The blocked traffic included our SQL injection tests and automated scanners from the internet looking for known weak pages. Normal visitors could still browse and order.
 
 ![AWS WAF Validation](assets/waf-validation.png)
 
